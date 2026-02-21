@@ -1,0 +1,78 @@
+c-concepts
+loopings:
+snippet:
+variable:temporary name to allocate memory
+
+ex:
+int(hereint means memory addres) x=6;here 6=binary operator
+int -min 2 bytes
+1byte=8bits
+2*8bytes=16bits
+0000 0000 0000 0000 = 6
+6= 110
+1*4+1*2+0*1
+0000 0000 0000 0110 =6(memory allocation for decimal '6')
+how many types of names are there for allocated memory?
+int x;
+-2 names
+ - assigned automaticallyby the processor (os)which is called as memory address
+- assigned by the developer as per project requirements, which is called as variable
+snippet:
+ find the out for below program
+int i=1;
+for(;i<=5;){
+printf("%d",i);
+i++;(ans:correct:1,2,3,4,5)
+}
+a.syntax error
+b.run error
+un-terminated error
+for loop
+syn:
+int i;
+for(i=1;i<=5;i++){
+ }
+syn2:
+int i=1;
+for(;i<=5;i++){
+}
+break statement is used to control flow or cursor from code block area
+        code block-loop,function,struct,union,nestedloop,drivermethod
+exit-terminate from program flow
+syn:3
+int i;
+for (i=1;i<=5;){
+i++;
+}
+syn4:
+int i=1;
+for (;i<=5;){
+----
+----
+i++;
+}
+to find the time complexity for given
+#int i;
+for(i=1;i<=10;i++){
+----
+---
+}
+pc=10 times
+time complexity is:o(10)
+a.N(10)
+b.10 times
+c.o(10) times -correct(order of notation)
+d.none
+
+ #to finfd output given
+int i,j;
+for(i=1;i<=5;i++) { // outer loop 
+j=1;
+do{ // inner loop
+printf("%d",j);
+j++;
+}while(j<=i);
+}
+ans: j is executed i times
+when cursor starts from outer to inner loop inner loop starts with initialization
+

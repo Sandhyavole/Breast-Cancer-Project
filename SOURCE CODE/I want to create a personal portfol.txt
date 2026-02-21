@@ -1,0 +1,92 @@
+I want to create a personal portfolio website exactly  — same layout, animations, responsiveness, and modern design.
+
+Please generate the complete code (HTML, CSS, JavaScript, and assets folder) for my portfolio using the following details:
+
+👩‍💻 Personal Details
+
+Name: sandhya vole
+Tagline/Title: Aspiring AI & Web Developer | Microsoft Certified: Azure AI Fundamentals 
+
+Bio: I’m a 4th-year CSE Student at Malla Reddy Engineering College (CGPA: 8.4). I’m passionate about building intelligent web applications and solving real-world problems using AI and modern web technologies. I actively participate in hackathons and tech events to explore innovative ideas.
+
+Profile Image: 
+
+💼 Projects   
+
+🌿 Leaf Identification System using Machine Learning
+
+Description: A machine learning–based system that accurately identifies plant species from leaf images. The model uses feature extraction and image classification techniques to assist researchers and farmers in plant disease diagnosis and species recognition.
+Tech Stack: Python, TensorFlow, OpenCV, Flask, HTML, CSS
+
+
+🚗 Prediction of Used Car Prices using AI & Neural Networks
+
+Description: An AI-powered web application that predicts the resale value of used cars based on key parameters such as brand, model, mileage, fuel type, and year of manufacture. Implemented regression and neural network models to improve prediction accuracy.
+Tech Stack: Python, Pandas, NumPy, Scikit-learn, TensorFlow, Flask
+
+
+⛓️ Blockchain-Based Crowdsourcing Loan Platform for Higher Education
+
+Description: A decentralized platform that enables transparent, peer-to-peer educational funding for students in developing countries. Built on blockchain technology to ensure secure transactions, traceability, and trust between donors and recipients.
+Tech Stack: Solidity, Ethereum, Web3.js, Node.js, Flask, HTML, CSS, JavaScript
+
+
+🧬 Breast Cancer Classification — Predicting Malignant or Benign Tumors
+
+Description: A machine learning project that predicts whether a breast tumor is malignant or benign using the Breast Cancer Wisconsin Dataset. The model leverages supervised learning techniques to analyze cell nucleus features and assist in early cancer diagnosis.
+Tech Stack: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Flask
+
+
+🏆 Achievements
+
+Microsoft Certified: Azure AI Fundamentals, 2024
+
+🧠 Skills
+
+Frontend: HTML, CSS, JavaScript, React
+
+Backend: Python, Java, Flask, Node.js
+
+Database: SQL, MongoDB
+
+🔗 Social Links
+
+LinkedIn:https://www.linkedin.com/in/sandhya-vole-a27a54353
+
+GitHub: https://github.com/JAHNAVIPATEL219
+
+Email: sandhyavole@gmail.com
+
+🎨 Design Preferences
+
+Use the same color scheme and layout as the reference website (blue theme).
+
+Responsive for mobile and desktop.
+
+Modern animations and smooth scrolling.
+
+⚙ Extra Features
+
+Typing animation in the hero section.
+
+Modal popups for project details.
+
+Contact form connected via Formspree.
+
+Downloadable resume button (link placeholder: #).
+
+Footer text: “Made with ❤ by Sandhya Vole — © 2025”.
+
+📁 Output Requirements
+
+Provide all code in a single folder structure:
+
+index.html
+
+style.css
+
+script.js
+
+assets/ (for images, icons, etc.)
+
+Make it ready to deploy on Netlify.
